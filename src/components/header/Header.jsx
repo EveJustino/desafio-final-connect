@@ -49,7 +49,7 @@ export default function Header() {
         )}
         <img
           className={S.imgUser}
-          src="https://avatars.githubusercontent.com/u/118212495?v=4"
+          src="https://avatars.githubusercontent.com/u/88124314?s=400&u=6089f5dd05fca1049a858baf7e5e9390143df666&v=4"
           alt=""
           onClick={() => setMenuAberto(!menuAberto)}
         />

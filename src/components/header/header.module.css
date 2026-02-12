@@ -1,0 +1,72 @@
+.header {
+  height: 100px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  background-color: #205691;
+  padding: 0 20px;
+  position: relative;
+}
+
+.header .imgLogo {
+  width: 100%;
+}
+
+.header .nav {
+  width: 100%;
+  max-width: 600px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.header .nav .link {
+  color: white;
+  font-size: 22px;
+  font-family: "Source Sans 3", sans-serif;
+  padding: 5px 20px;
+}
+
+.header .imgUser {
+  width: 50px;
+  border-radius: 50%;
+  border: 3px solid #00aaff;
+  cursor: pointer;
+}
+
+.navUser {
+  position: absolute;
+  right: 0;
+  top: 5rem;
+  background-color: #205691;
+}
+
+.navUser a {
+  display: block;
+  padding: 5px 10px;
+  color: white;
+  text-align: end;
+}
+
+.closedNav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .imgLogo {
+    max-width: 57px;
+  }
+}
+/*# sourceMappingURL=header.module.css.map */

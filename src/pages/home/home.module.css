@@ -1,0 +1,162 @@
+.main {
+  border: solid 2px red;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.main img {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  max-width: 100%;
+  min-width: 0;
+  -o-object-fit: contain;
+     object-fit: contain;
+  display: block;
+}
+
+.info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: space-evenly;
+      -ms-flex-pack: space-evenly;
+          justify-content: space-evenly;
+  padding: 0 20px;
+}
+
+.info h1 {
+  font-size: 90px;
+  color: #205691;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
+  max-width: 45rem;
+}
+
+.info p {
+  font-family: 'Inter', sans-serif;
+  color: #205691;
+  font-size: 24px;
+  font-weight: 400;
+  max-width: 45rem;
+}
+
+.info button {
+  border: none;
+  font-family: 'Source Sans 3', sans-serif;
+  background-color: #fd7267;
+  color: white;
+  padding: 20px 0;
+  max-width: 330px;
+  font-size: 24px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.infoDados {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.infoDados article {
+  width: 168px;
+  height: 69px;
+}
+
+.infoDados article h2, .infoDados article h3 {
+  color: #205691;
+  text-align: center;
+}
+
+.infoDados article h2 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.infoDados article h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .main {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    height: auto;
+  }
+  .main img {
+    width: 100%;
+    max-width: 522px;
+  }
+  .info {
+    width: 100%;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+  }
+  .info h1 {
+    font-size: 80px;
+  }
+  .info h1,
+  .info p {
+    text-align: center;
+  }
+  .info button {
+    font-size: 20px;
+    padding: 15px;
+    margin: 20px 0;
+  }
+  .infoDados article {
+    width: 120px;
+  }
+  .infoDados article h2 {
+    font-size: 30px;
+  }
+  .infoDados article h3 {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 500px) {
+  .main {
+    height: 1000px;
+  }
+  .info h1 {
+    font-size: 40px;
+  }
+  .info p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .infoDados {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+}
+/*# sourceMappingURL=home.module.css.map */
