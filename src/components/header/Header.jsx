@@ -55,7 +55,7 @@ export default function Header() {
         />
       </header>
       <nav className={menuAberto ? S.navUser : S.closedNav}>
-        <Link to={"/usuario"}>Vincius Bispo</Link>
+        <Link to={"/usuario"}>Laye Justino</Link>
         <Link>Meu Voluntariado</Link>
         <Link>Configurações de conta</Link>
         {isMobile && (

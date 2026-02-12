@@ -22,14 +22,12 @@
         article:not(:Last-child){
             border-right: 1px solid #cbcbcb;
         }
-
-
     }
 }
 
 @media (max-width: 768px) {
     .main{
-        height: 160vh;
+        height: 100vh;
         padding: 0 20px;
         h1{
             font-size: 40px;
@@ -39,6 +37,7 @@
             gap: 10px;
             article{
                 min-width: 250px;
+                height: 40vh;
             }
             article:not(:Last-child){
                 border-right: none;
@@ -49,12 +48,11 @@
 
 @media (max-width: 540px){
     .main{
-        height: 220vh;
-    }
-}
-
-@media (max-width: 540px){
-    .main{
-        height: 220vh;
+        height: 200vh;
+        section{
+            article{
+                height:60vh;
+            }
+        }
     }
 }

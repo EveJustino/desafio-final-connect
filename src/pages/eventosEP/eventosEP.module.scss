@@ -8,6 +8,7 @@
         font-family: "Source Sans 3", sans-serif;
         color: #205691;
         font-size: 60px;
+        text-align: center;
     }
 
     section{
@@ -22,7 +23,37 @@
         article:not(:Last-child){
             border-right: 1px solid #cbcbcb;
         }
+    }
+}
 
+@media (max-width: 768px) {
+    .main{
+        height: 100vh;
+        padding: 0 20px;
+        h1{
+            font-size: 40px;
+        }
+        section{
+            flex-wrap: wrap;
+            gap: 10px;
+            article{
+                min-width: 250px;
+                height: 40vh;
+            }
+            article:not(:Last-child){
+                border-right: none;
+            }
+        }
+    }
+}
 
+@media (max-width: 540px){
+    .main{
+        height: 200vh;
+        section{
+            article{
+                height:60vh;
+            }
+        }
     }
 }
